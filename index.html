@@ -47,7 +47,7 @@ input, textarea {
   border-radius: 14px;
   box-shadow: 0 2px 8px #00000018;
 }
-  /* Wahab Social Home Page */
+  /* Handbook Social Home Page */
 .cover-section {
   background: linear-gradient(135deg, #1877f2, #0d47a1) !important;
   color: white;
@@ -75,7 +75,7 @@ textarea:focus {
   border-color: #1877f2;
 }
   
-/* Wahab Social - Post Cards */
+/* Handbook Social - Post Cards */
 .post,
 .post-card,
 #posts > div,
@@ -131,7 +131,7 @@ h3{margin-top:0}
 footer{text-align:center;padding:15px;color:#777}
 .liker-list{font-size:14px;color:#444;margin:7px 0;overflow-wrap:anywhere}
 .comment-line{background:#f0f2f5;padding:8px;border-radius:8px;margin:7px 0;overflow-wrap:anywhere}
-/* Wahab Social New Design */
+/* Handbook Social New Design */
 body {
   background: #f0f2f5;
   color: #1c1e21;
@@ -326,7 +326,7 @@ font-size: 12px;
 padding: 10px 2px;
 }
 }
-/* Wahab Social Cover Design */
+/* Handbook Social Cover Design */
 .cover-section {
 width: 100%;
 max-width: 900px;
@@ -460,7 +460,7 @@ height: 120px;
   font-weight: bold;
 }
   
-/* Wahab Social - Modern Facebook Style */
+/* Handbook Social - Modern Facebook Style */
 body {
   background: #f0f2f5;
   color: #1c1e21;
@@ -605,7 +605,7 @@ button {
   border-radius:12px;
   margin-bottom:15px;
 ">
-<h1>Wahab Social ❤️</h1>
+<h1>Handbook Social ❤️</h1>
 <p>Connect with friends • Share happiness</p>
 <p>🌟 Together We Grow 🌟</p>
 </div>
@@ -628,13 +628,13 @@ src=""
     style="display:none"
   >
 </div>
-<header>Wahab Social ❤️</header>
+<header>Handbook Social ❤️</header>
 
 <div class="container">
   <div id="status" class="hidden"></div>
 
   <section id="authSection" class="card">
-    <h2>Welcome to Wahab Social</h2>
+    <h2>Welcome to Handbook Social</h2>
     <p>Connect with friends ❤️</p>
 
     <div id="signupFields" class="hidden">
@@ -725,7 +725,7 @@ src=""
   </main>
 </div>
 
-<footer>Wahab Social © 2026</footer>
+<footer>Handbook Social © 2026</footer>
 
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
@@ -1272,12 +1272,12 @@ commentBtn.addEventListener("click", () =>
   shareBtn.textContent = "🔗 Share";
 
   shareBtn.addEventListener("click", async () => {
-    const shareText = (post.name || "User") + " on Wahab Social: " + (post.text || "");
+    const shareText = (post.name || "User") + " on Handbook Social: " + (post.text || "");
 
     try {
       if (navigator.share) {
         await navigator.share({
-          title: "Wahab Social",
+          title: "Handbook Social",
           text: shareText,
           url: location.href
         });
@@ -1338,7 +1338,7 @@ window.addEventListener("error", event => {
 window.addEventListener("unhandledrejection", event => {
   showMessage("Error: " + (event.reason?.message || String(event.reason)));
 });
-// Wahab Social Notifications
+// Handbook Social Notifications
 
 $("notificationBtn").addEventListener("click", async () => {
   if (!currentUser) {
@@ -1388,7 +1388,7 @@ $("notificationBtn").addEventListener("click", async () => {
     list.textContent = "Could not load notifications.";
   }
 });
-// Wahab Social - Search Users
+// Handbook Social - Search Users
 
 $("userSearchBtn").addEventListener("click", async () => {
   const searchName = $("userSearchInput").value.trim().toLowerCase();
